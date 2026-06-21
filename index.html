@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Feri Romansyah | Portfolio</title>
+  <meta name="description" content="Portfolio cyber-style Feri Romansyah dengan tema dark, cool, dan villain sedikit." />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor" aria-hidden="true"></div>
+  <div class="cursor cursor--inner" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div id="particles" aria-hidden="true"></div>
+
+  <header class="header">
+    <nav class="nav">
+      <a class="brand" href="#home" aria-label="Beranda">
+        <span class="brand__mark">PFR</span>
+        <span class="brand__text">PORTFOLIO FERI ROMANSYAH</span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">Tentang</a></li>
+        <li><a href="#achievement">Achievement</a></li>
+        <li><a href="#skill">Skill</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Kontak</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero__content reveal">
+        <p class="eyebrow">Quality Control • Accounting Administration • Vulnerability Researcher</p>
+        <h1 class="title">
+          Saya <span>Feri Romansyah</span><br />
+        </h1>
+        <p class="subtitle" style="text-align: justify;">
+          Lulusan SMK Negeri 1 Anyer jurusan Kimia Industri dan saat ini melanjutkan studi S1 Teknik Industri di Universitas Al-Khairiyah. Berpengalaman di Quality Control, Accounting Administration, dan memiliki apresiasi penghargaan dari BMKG yang telah menemukan Vulnerability.
+        </p>
+
+        <div class="typing-wrap" aria-live="polite">
+          <span class="typing-label">Role:</span>
+          <span class="typing" id="typing"></span>
+          <span class="typing-caret" aria-hidden="true"></span>
+        </div>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="#achievement">Lihat Achievement</a>
+          <a class="btn btn--ghost" href="assets/cv-feri-romansyah.pdf" target="_blank" rel="noopener">Download CV</a>
+        </div>
+
+        <div class="hero__stats">
+          <article class="stat-card">
+            <span class="stat-card__value">2</span>
+            <span class="stat-card__label">Bidang pengalaman</span>
+          </article>
+          <article class="stat-card">
+            <span class="stat-card__value">1</span>
+            <span class="stat-card__label">Responsible Disclosure</span>
+          </article>
+        </div> 
+      </div>
+
+      <div class="hero__visual reveal" data-delay="120">
+        <div class="portrait">
+          <div class="portrait__frame">
+            <img src="assets/profile.jpg" alt="Foto Feri Romansyah" class="portrait__image" />
+          </div>
+          <div class="portrait__glow"></div>
+        </div>
+
+        <div class="floating-card floating-card--top">
+          <span class="floating-card__dot"></span>
+          <div>
+            <strong>Feri Romansyah</strong>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="about">
+      <div class="section__header reveal">
+        <p class="section__tag">About</p>
+        <h2 class="section__title">Profil Singkat</h2>
+      </div>
+
+      <div class="grid grid--2">
+        <article class="panel reveal">
+          <p class="panel__lead" style="text-align: justify;">
+            Saya Feri Romansyah, lulusan SMK Negeri 1 Anyer jurusan Kimia Industri, dan saat ini
+            melanjutkan pendidikan S1 Teknik Industri di Universitas Al-Khairiyah.
+          </p>
+          <p class="panel__text" style="text-align: justify;">
+           Saya memiliki pengalaman praktik kerja lapangan di PT. Golden Harvest Cocoa Indonesia
+           pada bagian Quality Control (Chemical & Mikrobiologi), serta pengalaman kerja sebagai
+           Accounting Administration di PT. Alam Dunia Engineering & Constructions. Saya terbiasa bekerja disiplin, bertanggung jawab, dan
+           memperhatikan detail.
+          </p>
+          <div class="chips">
+            <span class="chip">Bug Hunter</span>
+            <span class="chip">Vulnerability Researcher</span>
+            <span class="chip">Quality Control</span>
+            <span class="chip">Microsoft Office</span>
+            <span class="chip">Accounting Admin</span>
+          </div>
+        </article>
+
+        <article class="panel panel--glass reveal" data-delay="100">
+          <h3 class="panel__subtitle">Hobi</h3>
+          <ul class="bullet-list">
+            <li>Bermain Bulu Tangkis</li>
+            <li>Mancing</li>
+            <li>Berkebun</li>
+            <li>Eksplorasi Teknologi Informasi</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="achievement">
+      <div class="section__header reveal">
+        <p class="section__tag">Achievement</p>
+        <h2 class="section__title">Pencapaian Bug Hunter</h2>
+      </div>
+
+      <div class="achievement reveal" data-delay="100">
+        <div class="achievement__icon" aria-hidden="true">◆</div>
+        <div class="achievement__content">
+          <h3>Responsible Disclosure ke BMKG</h3>
+          <p style="text-align: justify;">
+            Berhasil membantu melaporkan temuan kerentanan pada salah satu domain website BMKG, tepatnya
+            terkait broken access control atau broken link hijacking, sebagai bentuk kontribusi
+            keamanan yang bertanggung jawab.
+          </p>
+          <div class="achievement__actions">
+            <a class="btn btn--primary" href="assets/sertifikat-bug-hunter-bmkg.pdf" target="_blank" rel="noopener">Lihat Sertifikat</a>
+            <a class="btn btn--ghost" href="assets/cv-feri-romansyah.pdf" target="_blank" rel="noopener">Lihat CV</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="skill">
+      <div class="section__header reveal">
+        <p class="section__tag">Skill</p>
+        <h2 class="section__title">Kemampuan Saya</h2>
+      </div>
+
+      <div class="skills grid grid--3">
+        <article class="skill-card reveal" data-delay="80">
+          <span class="skill-card__icon">01</span>
+          <h3>Quality Control</h3>
+          <p style="text-align: justify;">Pengujian sampel, pengolahan data uji, dan ketelitian saat bekerja di laboratorium.</p>
+        </article>
+        <article class="skill-card reveal" data-delay="160">
+          <span class="skill-card__icon">02</span>
+          <h3>Microsoft Office</h3>
+          <p style="text-align: justify;">Dokumen, spreadsheet, laporan kerja, dan administrasi dasar yang rapi dan efisien.</p>
+        </article>
+        <article class="skill-card reveal" data-delay="240">
+          <span class="skill-card__icon">03</span>
+          <h3>Teamwork</h3>
+          <p style="text-align: justify;">Komunikasi, disiplin waktu, dan kerja sama saat menangani tugas tim maupun individu.</p>
+        </article>
+        <article class="skill-card reveal" data-delay="240">
+          <span class="skill-card__icon">04</span>
+          <h3>OSINT (Open Source Intelligence)</h3>
+          <p style="text-align: justify;">Mengumpulkan dan menganalisis informasi dari sumber terbuka untuk kebutuhan investigasi dan riset digital.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="section__header reveal">
+        <p class="section__tag">Education</p>
+        <h2 class="section__title">Riwayat Pendidikan</h2>
+      </div>
+
+      <div class="timeline">
+        <article class="timeline__item reveal">
+          <span class="timeline__year">2021 - 2024</span>
+          <h3>SMK Negeri 1 Anyer</h3>
+          <p>Kimia Industri.</p>
+        </article>
+        <article class="timeline__item reveal" data-delay="90">
+          <span class="timeline__year">2024 - sekarang</span>
+          <h3>Universitas Al-Khairiyah</h3>
+          <p>Teknik Industri.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section--alt" id="contact">
+      <div class="section__header reveal">
+        <p class="section__tag">Contact</p>
+        <h2 class="section__title">Mari Terhubung</h2>
+      </div>
+
+      <div class="contact reveal" data-delay="100">
+        <a
+        href="https://mail.google.com/mail/?view=cm&fs=1&to=feri.romansyah100@gmail.com"
+        target="_blank"
+        class="contact__item contact__item--email" href="mailto:feri.romansyah100@gmail.com?subject=Portfolio%20Feri%20Romansyah&body=Halo%20Feri%2C%20saya%20ingin%20menghubungi%20Anda%20terkait%20portofolio%20bug%20hunter%20ini." aria-label="Kirim email ke Feri Romansyah">
+          <span class="contact__label">Email</span>
+          <strong>feri.romansyah100@gmail.com</strong>
+        </a>
+        <a class="contact__item" href="tel:+6285545253762">
+          <span class="contact__label">Phone</span>
+          <strong>+62 855-4525-3762</strong>
+        </a>
+        <a class="contact__item" href="https://www.linkedin.com/in/feri-romansyah-3b8786339" target="_blank" rel="noopener">
+          <span class="contact__label">LinkedIn</span>
+          <strong>Feri Romansyah</strong>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Portfolio Feri Romansyah</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
